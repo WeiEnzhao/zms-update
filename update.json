@@ -1,1 +1,12 @@
-{"versionCode":2089,"versionName":"2.0.88","apkUrl":"http://47.253.131.124/zms-apk/zms-2.0.88-arm64.apk","note":"当前版本"}
+{
+  "versionCode": 2293,
+  "versionName": "2.0.292",
+  "apkUrl": "http://47.253.131.124/zms-apk/zms-2.0.292-arm64.apk",
+  "apk_sha256": "47c9805a28940096265c66da6384b91a29f179fd1fb2f3acfe3fb027cfb9ff84",
+  "note": "新版发布",
+  "changelog": [
+    "赞美诗播放状态续读修复（不再跳第0首）",
+    "底栏播放续读与重启位置记忆修复",
+    "音源页下载项收敛"
+  ]
+}
